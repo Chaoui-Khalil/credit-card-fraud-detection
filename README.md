@@ -2,6 +2,8 @@
 
 Application Streamlit pour la détection de fraude par carte de crédit utilisant le modèle XGBoost.
 
+> **Démo en ligne (accès libre) :** [**Ouvrir l'application sur Streamlit Cloud**](https://credit-card-fraud-detection-ojtgn6gc9ejjzee7gdvumz.streamlit.app)  
+> *Aucune installation requise — testez directement dans votre navigateur.*
 
 ## Fonctionnalités enrichies
 
